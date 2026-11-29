@@ -1,0 +1,20 @@
+<!doctype html>
+<!-- lang 由 app.js 启动时按界面语言立即改成 zh-CN 或 en；这里先写“多种语言”，下面 noscript 是中英双语 -->
+<html lang="mul">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GSC Bing Dashboard</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main id="app"></main>
+<noscript>这个页面需要 JavaScript。This page needs JavaScript.</noscript>
+<script src="vendor/mx.min.js"></script>
+<script src="i18n.js"></script>
+<script src="calc.js"></script>
+<!-- 由 node fetch.mjs 生成；还没跑过时这个文件不存在，页面会提示先跑 -->
+<script src="data/board-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

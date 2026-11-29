@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Runs fetch.mjs every day at 09:30 and 15:30. `node setup.mjs` fills this in and installs it;
+  to install by hand, see "Manual setup" in README.md.
+  __NODE__   absolute path of node (the output of `command -v node`; launchd does not read your shell PATH)
+  __REPO__   absolute path of this repository
+  __LOGDIR__ log folder as a full path (~/Library/Logs/search-board with ~ expanded)
+  __LANG__   language of the log lines: zh or en
+  __CONFIG__ folder that holds the keys (~/.config/search-board with ~ expanded, unless you chose another one)
+  If the Mac is asleep at a scheduled time, launchd runs the job once after it wakes up.
+-->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>local.search-board.fetch</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>__NODE__</string>
+        <string>__REPO__/fetch.mjs</string>
+        <string>--lang</string>
+        <string>__LANG__</string>
+        <string>--config-dir</string>
+        <string>__CONFIG__</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>__REPO__</string>
+    <key>StartCalendarInterval</key>
+    <array>
+        <dict>
+            <key>Hour</key>
+            <integer>9</integer>
+            <key>Minute</key>
+            <integer>30</integer>
+        </dict>
+        <dict>
+            <key>Hour</key>
+            <integer>15</integer>
+            <key>Minute</key>
+            <integer>30</integer>
+        </dict>
+    </array>
+    <key>StandardOutPath</key>
+    <string>__LOGDIR__/fetch.log</string>
+    <key>StandardErrorPath</key>
+    <string>__LOGDIR__/fetch.err.log</string>
+    <key>ProcessType</key>
+    <string>Background</string>
+    <key>LowPriorityIO</key>
+    <true/>
+    <key>Nice</key>
+    <integer>10</integer>
+</dict>
+</plist>

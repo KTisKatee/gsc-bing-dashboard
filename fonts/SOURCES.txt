@@ -1,0 +1,8 @@
+页面用到的字体（只覆盖拉丁字母和数字；中文一律落到系统字体 PingFang SC / Hiragino Sans GB）
+
+instrument-sans.woff2
+  Instrument Sans，可变字重，Google Fonts 发布的 latin 子集
+  来源：https://github.com/Instrument/instrument-sans （Google Fonts: https://fonts.google.com/specimen/Instrument+Sans）
+  授权：SIL Open Font License 1.1，全文见 instrument-sans.OFL.txt
+
+原样拷贝，没有改动。

@@ -1,0 +1,14 @@
+{
+  "name": "gsc-bing-dashboard",
+  "private": true,
+  "type": "commonjs",
+  "description": "Local dashboard for Google Search Console and Bing Webmaster Tools data, opened straight from disk",
+  "license": "MIT",
+  "scripts": {
+    "setup": "node setup.mjs",
+    "check": "node setup.mjs --check",
+    "fetch": "node fetch.mjs",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=24" }
+}

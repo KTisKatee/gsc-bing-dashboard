@@ -1,0 +1,59 @@
+/* 方案四：纯白墨印（Pure White & Ink）
+   思路：纯白画布配极浅冷灰卡片、高对比纯墨字与印刷双色折线，利落如金融数据表；深色走深黑曜石高对比。
+   主色：谷歌 钴蓝 #1158a6 / #5ba4f5；Bing 朱砂红橙 #c94012 / #f57a4e；提醒 桑葚紫 #6a2c70 / #d896e0；错误 信号红 #b51424 / #ff707d。 */
+:root {
+    --bg: #ffffff;
+    --panel: #f4f5f7;
+    --panel-2: #eaedf1;
+    --hover: #dfe4ea;
+    --ink: #0e1116;
+    --muted: #454d58;
+    --faint: #5a6370;
+    --line: #d4dae2;
+    --line-soft: #e5e9ef;
+    --grid: #dfe4eb;
+    --google: #1158a6;
+    --google-soft: #ddeafa;
+    --bing: #c94012;
+    --bing-soft: #f9ebe5;
+    --up: #0d7042;
+    --down: #b51424;
+    --warn-bg: #f2e6f4;
+    --warn: #6a2c70;
+    --err: #b51424;
+    --err-bg: #fde7ea;
+    --off-bg: #e3e7ec;
+    --gap: #eceff3;
+    --cursor: #9aa4b2;
+    --shadow: rgba(14, 17, 22, .14);
+    --stale-bg: #a3101f;
+}
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #0c0e12;
+        --panel: #161a21;
+        --panel-2: #1f252f;
+        --hover: #28303d;
+        --ink: #f0f3f7;
+        --muted: #a5aebc;
+        --faint: #8b96a6;
+        --line: #2e3645;
+        --line-soft: #232935;
+        --grid: #242b37;
+        --google: #5ba4f5;
+        --google-soft: #192e47;
+        --bing: #f57a4e;
+        --bing-soft: #3b221a;
+        --up: #46cf8d;
+        --down: #ff707d;
+        --warn-bg: #321d36;
+        --warn: #d896e0;
+        --err: #ff707d;
+        --err-bg: #3d171d;
+        --off-bg: #232934;
+        --gap: #1c212a;
+        --cursor: #5c6678;
+        --shadow: rgba(0, 0, 0, .5);
+        --stale-bg: #96101e;
+    }
+}
